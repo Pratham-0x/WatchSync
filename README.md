@@ -1,58 +1,3 @@
-<h1 align="center">Welcome to watchsync 👋</h1>
-<p>
-  <img alt="Version" src="https://img.shields.io/badge/version-0.0.0-blue.svg?cacheSeconds=2592000" />
-  <a href="https://github.com/Pratham-0x/WatchSync#readme" target="_blank">
-    <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg" />
-  </a>
-  <a href="https://github.com/Pratham-0x/WatchSync/graphs/commit-activity" target="_blank">
-    <img alt="Maintenance" src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" />
-  </a>
-  <a href="https://github.com/lifeofpratham/WatchSync/blob/master/LICENSE" target="_blank">
-    <img alt="License: MIT" src="https://img.shields.io/github/license/Pratham-0x/watchsync" />
-  </a>
-</p>
-
-> Real-time synchronized video watching app <h1 align=&#34;center&#34;>Welcome to WatchSync 👋</h1> <p>   <a href=&#34;https://www.npmjs.com/package/my-project&#34; target=&#34;_blank&#34;>     <img alt=&#34;Version&#34; src=&#34;https://img.shields.io/npm/v/my-project.svg&#34;>   </a> </p>
-
-### 🏠 [Homepage](https://github.com/Pratham-0x/WatchSync#readme)
-
-### ✨ [Demo](https://watchsync.onrender.com)
-
-## Install
-
-```sh
-npm install
-```
-
-## Usage
-
-```sh
-npm start
-```
-
-## Author
-
-👤 **Pratham**
-
-* Github: [@Pratham-0x](https://github.com/Pratham-0x)
-
-## 🤝 Contributing
-
-Contributions, issues and feature requests are welcome!<br />Feel free to check [issues page](https://github.com/Pratham-0x/WatchSync/issues). You can also take a look at the [contributing guide](https://github.com/Pratham-0x/WatchSync/blob/master/CONTRIBUTING.md).
-
-## Show your support
-
-Give a ⭐️ if this project helped you!
-
-## 📝 License
-
-Copyright © 2025 [Pratham](https://github.com/Pratham-0x).<br />
-This project is [MIT](https://github.com/Pratham-0x/WatchSync/blob/master/LICENSE) licensed.
-
-***
-
-
-
 # WatchSync
 
 **Watch together. Stay in sync.**
@@ -74,8 +19,8 @@ Create a room, invite your friends, and enjoy synchronized video playback withou
 - **Synchronized Playback** — Keep video playback coordinated between participants.
 - **Watch Rooms** — Create rooms and invite others to join.
 - **Real-time Chat** — Communicate with other participants while watching.
-- **Real-time Communication** — Socket.IO handles communication between connected clients.
-- **Full-stack Architecture** — Separate frontend and backend applications.
+- **Real-time Communication** — Socket.IO enables communication between connected clients.
+- **Centralized Server Architecture** — A single Node.js application serves the frontend and manages real-time interactions.
 
 ---
 
@@ -99,64 +44,82 @@ cd WatchSync
 
 ### 2. Install dependencies
 
-Install dependencies for the frontend and backend separately.
+Install the project dependencies from the root directory:
 
 ```bash
-cd frontend
-npm install
-
-cd ../backend
 npm install
 ```
 
 ### 3. Configure environment variables
 
-Create the required `.env` files for your frontend and backend.
+If your local configuration requires environment variables, create a `.env` file in the project root and configure the required values.
 
-Refer to the environment configuration in the respective project directories.
+Refer to the server configuration for the exact environment variables.
 
 ### 4. Start the application
 
-Run the frontend and backend development servers in separate terminals using their respective development scripts.
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-> Note: The exact directory names, environment variables, and startup commands should be verified against the current repository configuration.
+Open the local URL printed in your terminal to access WatchSync.
+
+> The installation and startup commands should be checked against the current `package.json` before release.
 
 ---
 
 ## How It Works
 
-WatchSync uses a client-server architecture.
+WatchSync follows a centralized client-server architecture. The Node.js server serves the static frontend and coordinates real-time communication between connected users through Socket.IO.
 
-```text
-                 ┌──────────────────┐
-                 │      Users       │
-                 └────────┬─────────┘
-                          │
-                 ┌────────▼─────────┐
-                 │     Frontend     │
-                 │   Vite + UI      │
-                 └────────┬─────────┘
-                          │
-                    Socket.IO
-                          │
-                 ┌────────▼─────────┐
-                 │     Backend     │
-                 │  Node.js        │
-                 │  Express        │
-                 └────────┬─────────┘
-                          │
-                 Real-time events
-                          │
-                 ┌────────▼─────────┐
-                 │ Connected Users  │
-                 └──────────────────┘
+### Architecture
+
+```mermaid
+flowchart TD
+    A[User opens WatchSync] --> B[public/index.html]
+
+    B --> C[main.js]
+    C --> D[Name Registration]
+
+    B --> E[controls.js]
+    B --> F[script.js]
+
+    D --> G[Socket.IO Connection]
+    E --> F
+    F <--> G
+
+    G <--> H[index.js - Node.js Server]
+
+    H --> I[Static Asset Serving]
+    H --> J[Socket Event Coordination]
+    H --> K[Current Playback State]
+
+    J <--> L[Connected Clients]
+    K --> J
+    L --> M[Playback Synchronization and Chat]
 ```
 
-The backend coordinates real-time communication between participants, allowing shared watching sessions and chat interactions.
+### Client-side
+
+The browser handles the watch interface, user registration, playback controls, and real-time interactions.
+
+| File | Responsibility |
+|---|---|
+| `public/index.html` | Main watch interface |
+| `public/scripts/main.js` | User name registration |
+| `public/scripts/controls.js` | Playback controls |
+| `public/scripts/script.js` | Playback synchronization and chat client |
+
+### Server-side
+
+The root `index.js` handles the server-side responsibilities:
+
+- Serving static frontend assets.
+- Managing Socket.IO connections and events.
+- Coordinating real-time communication.
+- Maintaining current playback state.
 
 ---
 
@@ -164,11 +127,11 @@ The backend coordinates real-time communication between participants, allowing s
 
 | Layer | Technology |
 |---|---|
-| Frontend | Vue / Vite |
-| Backend | Node.js |
+| Runtime | Node.js |
 | Server framework | Express.js |
 | Real-time communication | Socket.IO |
-| Deployment | Vercel / Render |
+| Frontend | HTML, CSS, JavaScript |
+| Deployment | Render |
 
 ---
 
@@ -176,14 +139,25 @@ The backend coordinates real-time communication between participants, allowing s
 
 ```text
 WatchSync/
-├── frontend/
-│   └── ...
 │
-├── backend/
-│   └── ...
+├── public/
+│   ├── index.html
+│   │
+│   ├── scripts/
+│   │   ├── main.js
+│   │   ├── controls.js
+│   │   └── script.js
+│   │
+│   └── ... (static assets)
 │
-└── README.md
+├── index.js
+├── package.json
+├── package-lock.json
+├── README.md
+└── ...
 ```
+
+**Note:** The frontend is served directly from the `public/` directory by the Node.js server. There are no separate frontend and backend applications to install or run.
 
 ---
 
@@ -201,10 +175,7 @@ Visual demonstrations of WatchSync will be added here.
 
 ## Deployment
 
-WatchSync has been deployed using:
-
-- **Frontend:** Vercel
-- **Backend:** Render
+WatchSync is deployed on Render.
 
 Try the application:
 
