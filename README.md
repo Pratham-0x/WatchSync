@@ -2,17 +2,15 @@
 
 ### Watch together. Stay in sync.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" alt="Project Status"/>
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Runtime-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" alt="Node.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/Socket.IO-Real--time-black?style=for-the-badge&logo=socket.io](https://img.shields.io/badge/Socket.IO-Real--time-black?style=for-the-badge\&logo=socket.io)" alt="Socket.IO"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/>
-\</p>
+WatchSync is a real-time video-watching application that lets people watch videos together and communicate through an integrated chat experience.
 
-\<p align="center">   \<b>A real-time synchronized video-watching experience with integrated chat.\</b>   \<br/>   Watch the same video with others, stay synchronized, and communicate in real time. \</p>
+Create a room, invite your friends, and enjoy synchronized video playback without having to coordinate playback manually.
 
-\<p align="center">   \<a href="[https://watchsync.onrender.com](https://watchsync.onrender.com)">\<strong>🚀 Live Demo\</strong>\</a>   \&nbsp; • \&nbsp;   \<a href="#-getting-started">Get Started\</a>   \&nbsp; • \&nbsp;   \<a href="#-contributing">Contribute\</a> \</p>
-
+<p align="center">
+  <a href="https://watchsync.onrender.com">Live Demo</a> ·
+  <a href="https://github.com/Pratham-0x/WatchSync/issues">Report a Bug</a> ·
+  <a href="https://github.com/Pratham-0x/WatchSync">Source Code</a>
+</p>
 ---
 
 ## ✨ Overview
