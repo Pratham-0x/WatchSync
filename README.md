@@ -11,7 +11,6 @@ Create a room, invite your friends, and enjoy synchronized video playback withou
   <a href="https://github.com/Pratham-0x/WatchSync/issues">Report a Bug</a> ·
   <a href="https://github.com/Pratham-0x/WatchSync">Source Code</a>
 </p>
----
 
 ## ✨ Overview
 
@@ -30,12 +29,6 @@ The application currently serves a single static video, `video.mp4`, from its pu
 | 👤 Name Registration     | Register a display name before interacting.         |
 | ⚡ Live Communication     | Socket.IO handles real-time client-server events.   |
 | 📺 Shared Video          | Watch a common video served by the application.     |
-
-## 🖥️ Preview
-
-\<p align="center">   \<i>Screenshots and gameplay-style demonstrations coming soon.\</i> \</p>
-
-\<!-- Replace these placeholders with actual screenshots.  \<p align="center">   \<img src="docs/images/watchsync-preview\.png" width="85%" alt="WatchSync interface"/> \</p>  -->
 
 ---
 
@@ -84,7 +77,6 @@ flowchart TD
 
 ## 🛠️ Tech Stack
 
-\<p>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white](https://img.shields.io/badge/Socket.IO-010101?style=flat-square\&logo=socket.io\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/> \</p>
 
 | Technology | Purpose                               |
 | ---------- | ------------------------------------- |
@@ -195,12 +187,6 @@ Potential future improvements:
 
 WatchSync is deployed on [Render](https://render.com/).
 
-\<p align="center">
-&#x20; \<a href="[https://watchsync.onrender.com](https://watchsync.onrender.com)">
-&#x20;   \<img src="[https://img.shields.io/badge/TRY%20WATCHSYNC-Live%20Demo-46A758?style=for-the-badge](https://img.shields.io/badge/TRY%20WATCHSYNC-Live%20Demo-46A758?style=for-the-badge)" alt="Try WatchSync"/>
-&#x20; \</a>
-\</p>
-
 [**Open WatchSync →**](https://watchsync.onrender.com)
 
 ---
@@ -225,12 +211,6 @@ For major changes, please open an issue first to discuss your ideas.
 
 Developer and creator of WatchSync.
 
-\<p>
-&#x20; \<a href="[https://github.com/Pratham-0x](https://github.com/Pratham-0x)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Pratham--0x-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Pratham--0x-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile"/>
-&#x20; \</a>
-\</p>
-
 ---
 
 ## 📄 License
@@ -239,8 +219,8 @@ See the [LICENSE](LICENSE) file for licensing information.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Made with ❤️ by Pratham\</b>
-&#x20; \<br/>
-&#x20; \<sub>Watch together. Stay in sync.\</sub>
-\</p>
+<p align="center">
+&#x20; <b>Made with ❤️ by Pratham</b>
+&#x20; <br/>
+&#x20; <sub>Watch together. Stay in sync.</sub>
+</p>
